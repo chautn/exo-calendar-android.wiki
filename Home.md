@@ -10,6 +10,7 @@ I'd also want to share my concerns about the app architecture / some code patter
 
 ## How to test it
 * A login module is missing so the server and credentials are hard-coded. I tested it against a localhost server (10.0.2.2 as known by the virtual device), user john. You might want to edit the code at [ExoCalendarApp](https://github.com/chautn/exo-calendar-android/blob/master/app/src/main/java/org/exoplatform/android/calendar/ExoCalendarApp.java) to test against a remote server (running Platform 4.2.x instance).  
-* [week view](https://drive.google.com/file/d/0B024ygfp3tQrX1ZmRUM3cEFwbzA/view?usp=sharing)  
-Tip :+1: click on the day card to view that day
-* Day view
+* [Week view](https://drive.google.com/file/d/0B024ygfp3tQrX1ZmRUM3cEFwbzA/view?usp=sharing)  
+:+1: click on the day card to view that day
+* [Day view](https://drive.google.com/file/d/0B024ygfp3tQrbFRXZ0xsSEg4OEU/view?usp=sharing)  
+:+1: click on an item to view its details
